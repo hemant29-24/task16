@@ -23,6 +23,3 @@ This project demonstrates the use of JavaScript map() and filter() functions.
 - HTML
 - CSS
 - JavaScript
-
-
-## 📂 Project Structure
